@@ -10,7 +10,6 @@ A simple, menu-driven command-line application that recommends movies based on t
 - [Features](#-features)
 - [How It Works](#-how-it-works)
 - [Tech Stack](#-tech-stack)
-- [Getting Started](#-getting-started)
 - [Sample Run](#-sample-run)
 - [Project Structure](#-project-structure)
 - [Code Overview](#-code-overview)
@@ -69,40 +68,6 @@ Option 7 ──► Exit message ──► End
 | Language | Python 3                         |
 | Libraries| None (uses only built-in features) |
 | Interface| Command line (terminal)          |
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- [Python 3](https://www.python.org/downloads/) installed on your system
-
-Check your version:
-
-```bash
-python --version
-```
-
-### Installation and Run
-
-1. **Clone the repository**
-
-   ```bash
-   git clone https://github.com/<your-username>/<your-repository-name>.git
-   ```
-
-2. **Go to the project folder**
-
-   ```bash
-   cd <your-repository-name>
-   ```
-
-3. **Run the program**
-
-   ```bash
-   python project.py
-   ```
-
-   On some systems, use `python3 project.py` instead.
 
 ## 💻 Sample Run
 
